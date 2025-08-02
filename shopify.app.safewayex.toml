@@ -1,0 +1,23 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "ceb2559bc3f339eb6237471eb0ac852e"
+name = "safewayex"
+handle = "safewayex"
+application_url = "https://stuart-disabled-fill-fifty.trycloudflare.com"
+embedded = true
+
+[webhooks]
+api_version = "2025-07"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = ""
+
+[auth]
+redirect_urls = ["https://stuart-disabled-fill-fifty.trycloudflare.com/auth/callback", "https://stuart-disabled-fill-fifty.trycloudflare.com/auth/shopify/callback", "https://stuart-disabled-fill-fifty.trycloudflare.com/api/auth/callback"]
+
+[pos]
+embedded = false
+
+[build]
+automatically_update_urls_on_dev = true
