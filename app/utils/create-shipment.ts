@@ -9,7 +9,6 @@ type ShipmentInput = {
   descriptionOfGoods: string;
   remark: string;
 };
-
 export async function createShipment(input: ShipmentInput) {
   const jobPayload = {
     countryName: "Bahrain",
