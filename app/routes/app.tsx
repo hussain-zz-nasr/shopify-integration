@@ -29,7 +29,7 @@ export default function App() {
           <Link to="/app" rel="home">
             Home
           </Link>
-          <Link to="/app/additional">Additional page</Link>
+          <Link to="/orders">Orders</Link>
           <Link to="/settings">Settings</Link>
           <Link to="/configs">Config</Link>
         </NavMenu>

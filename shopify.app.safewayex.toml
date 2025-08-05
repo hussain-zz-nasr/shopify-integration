@@ -3,7 +3,7 @@
 client_id = "ceb2559bc3f339eb6237471eb0ac852e"
 name = "safewayex"
 handle = "safewayex"
-application_url = "https://bull-listprice-flame-compiled.trycloudflare.com"
+application_url = "https://shopify.safeway-xp.com/"
 embedded = true
 
 [webhooks]
@@ -14,7 +14,7 @@ api_version = "2025-07"
 scopes = ""
 
 [auth]
-redirect_urls = ["https://bull-listprice-flame-compiled.trycloudflare.com/auth/callback", "https://bull-listprice-flame-compiled.trycloudflare.com/auth/shopify/callback", "https://bull-listprice-flame-compiled.trycloudflare.com/api/auth/callback"]
+redirect_urls = ["https://shopify.safeway-xp.com//auth/callback", "https://shopify.safeway-xp.com//auth/shopify/callback", "https://shopify.safeway-xp.com//api/auth/callback"]
 
 [pos]
 embedded = false

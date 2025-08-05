@@ -3,30 +3,22 @@
 client_id = "03a9516d998d8c3dd3157bd83927bb55"
 name = "safewayxp-shipment-integration"
 handle = "safewayxp-shipment-integration"
-application_url = "https://san-adaptor-funeral-locally.trycloudflare.com"
+application_url = "https://donate-sole-retailers-barriers.trycloudflare.com"
 embedded = true
 
 [build]
-automatically_update_urls_on_dev = true
 include_config_on_deploy = true
+automatically_update_urls_on_dev = true
 
 [webhooks]
 api_version = "2025-04"
-
-  [[webhooks.subscriptions]]
-  topics = [ "app/scopes_update" ]
-  uri = "/webhooks/app/scopes_update"
-
-  [[webhooks.subscriptions]]
-  topics = [ "app/uninstalled" ]
-  uri = "/webhooks/app/uninstalled"
 
 [access_scopes]
 # Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
 scopes = "write_products"
 
 [auth]
-redirect_urls = ["https://san-adaptor-funeral-locally.trycloudflare.com/auth/callback", "https://san-adaptor-funeral-locally.trycloudflare.com/auth/shopify/callback", "https://san-adaptor-funeral-locally.trycloudflare.com/api/auth/callback"]
+redirect_urls = ["https://donate-sole-retailers-barriers.trycloudflare.com/auth/callback", "https://donate-sole-retailers-barriers.trycloudflare.com/auth/shopify/callback", "https://donate-sole-retailers-barriers.trycloudflare.com/api/auth/callback"]
 
 [pos]
 embedded = false
