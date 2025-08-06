@@ -32,10 +32,13 @@
     "@shopify/app-bridge-react": "^4.1.6",
     "@shopify/polaris": "^13.9.5",
     "@shopify/react-i18n": "^7.14.0",
+    "@shopify/shopify-api": "^11.14.1",
     "@shopify/shopify-app-remix": "^3.8.5",
     "@shopify/shopify-app-session-storage-prisma": "^6.0.0",
+    "@types/next": "^8.0.7",
     "axios": "^1.11.0",
     "isbot": "^5.1.0",
+    "next": "^15.4.5",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "vite-tsconfig-paths": "^5.0.1"

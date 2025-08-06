@@ -3,7 +3,7 @@
 client_id = "03a9516d998d8c3dd3157bd83927bb55"
 name = "safewayxp-shipment-integration"
 handle = "safewayxp-shipment-integration"
-application_url = "https://donate-sole-retailers-barriers.trycloudflare.com"
+application_url = "https://appliances-alarm-supporting-fixed.trycloudflare.com"
 embedded = true
 
 [build]
@@ -18,7 +18,7 @@ api_version = "2025-04"
 scopes = "write_products"
 
 [auth]
-redirect_urls = ["https://donate-sole-retailers-barriers.trycloudflare.com/auth/callback", "https://donate-sole-retailers-barriers.trycloudflare.com/auth/shopify/callback", "https://donate-sole-retailers-barriers.trycloudflare.com/api/auth/callback"]
+redirect_urls = ["https://appliances-alarm-supporting-fixed.trycloudflare.com/auth/callback", "https://appliances-alarm-supporting-fixed.trycloudflare.com/auth/shopify/callback", "https://appliances-alarm-supporting-fixed.trycloudflare.com/api/auth/callback"]
 
 [pos]
 embedded = false

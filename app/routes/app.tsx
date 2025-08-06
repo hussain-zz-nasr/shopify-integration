@@ -10,7 +10,7 @@ import "@shopify/polaris/build/esm/styles.css";
 import { authenticate } from "../shopify.server";
 
 export const links = () => [
-  { rel: "stylesheet", href: "/build/_assets/polaris.css" }, // فقط إن كنت تستخدم static CSS، أو احذف هذا إن لم تحتاجه
+ // { rel: "stylesheet", href: "/build/_assets/polaris.css" }, // فقط إن كنت تستخدم static CSS، أو احذف هذا إن لم تحتاجه
 ];
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
